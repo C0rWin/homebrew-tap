@@ -1,8 +1,8 @@
 class Paneboard < Formula
   desc "Inbox for the coding agents running in your tmux"
   homepage "https://github.com/C0rWin/paneboard"
-  url "https://github.com/C0rWin/paneboard/archive/refs/tags/v0.9.0.tar.gz"
-  sha256 "315fb6d7df36806511eab72500bb3ce78341653d4364ecdf26a9cea9412655ce"
+  url "https://github.com/C0rWin/paneboard/archive/refs/tags/v0.9.1.tar.gz"
+  sha256 "50dc34f0cbbd9ab0c7fd2e91140fc21ce42fc86be7b6bfbed55d9b5bc28eddcf"
   license "MIT"
   head "https://github.com/C0rWin/paneboard.git", branch: "main"
 
